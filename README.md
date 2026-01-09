@@ -105,7 +105,6 @@ Rahul Pal
 
 GitHub: https://github.com/Raahul423
 
-Portfolio: yourportfolio.com (optional)
 
 
 
